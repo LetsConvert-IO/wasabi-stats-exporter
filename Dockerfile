@@ -8,7 +8,7 @@ ARG TARGETOS
 ARG TARGETARCH
 RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -o /app/wasabi_exporter main.go
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates
 
